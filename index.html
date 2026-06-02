@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HistoricalPlaces – Entdecke historische Orte auf der Karte, erfahre ihre Geschichte und erkunde Sehenswürdigkeiten in deiner Umgebung.">
+  <meta name="theme-color" content="#5c3d1f">
+  <title>HistoricalPlaces – Historische Orte entdecken</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="HistoricalPlaces Startseite">
+      <span class="brand-mark">HP</span>
+      <span class="brand-text">
+        <strong>HistoricalPlaces</strong>
+        <small id="brand-subtitle">Orte entdecken</small>
+      </span>
+    </a>
+
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="#features">Features</a>
+      <a href="#screens">Screens</a>
+      <a href="#privacy">Datenschutz</a>
+      <button id="lang-toggle" class="lang-toggle" aria-label="Toggle language">EN</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <span class="eyebrow" id="eyebrow-app">App für Entdecker</span>
+        <h1 id="hero-title">Entdecke historische Orte in deiner Umgebung.</h1>
+        <p class="lead" id="hero-desc">
+          HistoricalPlaces zeigt dir geschichtliche Sehenswürdigkeiten auf einer Karte,
+          versorgt dich mit detaillierten Informationen und hilft dir, die Geschichte deiner Region zu erkunden.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button button-primary" href="#screens" id="btn-screens">Screens ansehen</a>
+          <a class="button button-secondary" href="privacy.html" id="btn-privacy">Datenschutz lesen</a>
+        </div>
+
+        <ul class="hero-badges" aria-label="Key features">
+          <li id="badge-1">🗺️ Standortkarte</li>
+          <li id="badge-2">📖 Historische Informationen</li>
+          <li id="badge-3">🔔 Benachrichtigungen</li>
+          <li id="badge-4">🎨 Light & Dark Mode</li>
+        </ul>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-device-pair">
+          <div class="device-card device-card-light">
+            <span class="device-badge badge-light">☀️ Light</span>
+            <img src="MapScreenLight.png" alt="HistoricalPlaces Karte im Light Mode">
+          </div>
+          <div class="device-card device-card-dark">
+            <span class="device-badge badge-dark">🌙 Dark</span>
+            <img src="MapScreenDark.png" alt="HistoricalPlaces Karte im Dark Mode">
+          </div>
+        </div>
+        <div class="floating-card floating-card-top">
+          <span id="float-1">Light & Dark Mode</span>
+          <strong id="float-1-strong">Du entscheidest</strong>
+        </div>
+        <div class="floating-card floating-card-bottom">
+          <span id="float-2">Mit Ortsangabe</span>
+          <strong id="float-2-strong">Nahe bei dir</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="vorteile">
+      <div class="section-heading">
+        <span class="eyebrow" id="eyebrow-features">Kernfunktionen</span>
+        <h2 id="features-title">Was HistoricalPlaces kann</h2>
+        <p id="features-desc">
+          Eine umfassende Karten-App für alle, die Geschichte und Kultur entdecken möchten.
+        </p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-card">
+          <div class="feature-icon">🗺️</div>
+          <h3 id="feature-1-title">Karte mit Standortbezug</h3>
+          <p id="feature-1-desc">Finde historische Orte auf einer interaktiven Karte mit deinem genauen Standort.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">📚</div>
+          <h3 id="feature-2-title">Detailinformationen</h3>
+          <p id="feature-2-desc">Erfahre Wissenswertes über jeden Ort – mit Wikipedia-Inhalten und lokalen Fakten.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">🔍</div>
+          <h3 id="feature-3-title">Filter & Ansichten</h3>
+          <p id="feature-3-desc">Filtere Orte nach Kategorie und passe deine Entdeckungsreise an.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">📍</div>
+          <h3 id="feature-4-title">Besuchsverlauf</h3>
+          <p id="feature-4-desc">Speichere bereits besuchte Orte und tracke deine Entdeckungsroute.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">🔔</div>
+          <h3 id="feature-5-title">Benachrichtigungen & Audio</h3>
+          <p id="feature-5-desc">Erhalte Benachrichtigungen zu nahegelegenen Orten und nutze Sprachausgabe (TTS).</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="screens">
+      <div class="section-heading">
+        <span class="eyebrow" id="eyebrow-screens">App-Vorschau</span>
+        <h2 id="screens-title">So sieht HistoricalPlaces aus</h2>
+        <p id="screens-desc">Schaue dir die verschiedenen Bereiche der App an – Light und Dark Mode.</p>
+      </div>
+
+      <div class="screens-grid">
+        <article class="screen-card theme-showcase">
+          <div class="theme-pair">
+            <figure class="theme-shot theme-shot-light">
+              <img src="MapScreenLight.png" alt="Kartenansicht im Light Mode">
+              <figcaption class="theme-label">☀️ Light</figcaption>
+            </figure>
+            <figure class="theme-shot theme-shot-dark">
+              <img src="MapScreenDark.png" alt="Kartenansicht im Dark Mode">
+              <figcaption class="theme-label">🌙 Dark</figcaption>
+            </figure>
+          </div>
+          <h3 id="screen-1-title">Karte</h3>
+          <p id="screen-1-desc">Alle historischen Orte auf einen Blick – hell am Tag, entspannt nachts.</p>
+        </article>
+        <article class="screen-card theme-showcase">
+          <div class="theme-pair">
+            <figure class="theme-shot theme-shot-light">
+              <img src="PlaceDetailScreenLight.png" alt="Detailansicht im Light Mode">
+              <figcaption class="theme-label">☀️ Light</figcaption>
+            </figure>
+            <figure class="theme-shot theme-shot-dark">
+              <img src="PlaceDetailScreenDark.png" alt="Detailansicht im Dark Mode">
+              <figcaption class="theme-label">🌙 Dark</figcaption>
+            </figure>
+          </div>
+          <h3 id="screen-2-title">Ortsdetails</h3>
+          <p id="screen-2-desc">Tiefe Informationen zu jedem historischen Ort – Geschichte zum Entdecken.</p>
+        </article>
+        <article class="screen-card theme-showcase">
+          <div class="theme-pair">
+            <figure class="theme-shot theme-shot-light">
+              <img src="SettingsLight.png" alt="Einstellungen im Light Mode">
+              <figcaption class="theme-label">☀️ Light</figcaption>
+            </figure>
+            <figure class="theme-shot theme-shot-dark">
+              <img src="SettingsDark.png" alt="Einstellungen im Dark Mode">
+              <figcaption class="theme-label">🌙 Dark</figcaption>
+            </figure>
+          </div>
+          <h3 id="screen-3-title">Einstellungen</h3>
+          <p id="screen-3-desc">Personalisiere dein Erlebnis – Benachrichtigungen, Audio und Theme.</p>
+        </article>
+        <article class="screen-card theme-showcase">
+          <div class="theme-pair">
+            <figure class="theme-shot theme-shot-light">
+              <img src="ImageViewer.png" alt="Image Viewer im Light Mode">
+              <figcaption class="theme-label">📸 Viewer</figcaption>
+            </figure>
+            <figure class="theme-shot theme-shot-dark">
+              <img src="HistoryDark.png" alt="Verlauf im Dark Mode">
+              <figcaption class="theme-label">📜 Verlauf</figcaption>
+            </figure>
+          </div>
+          <h3 id="screen-4-title">Medien & Verlauf</h3>
+          <p id="screen-4-desc">Betrachte Fotos und verwalte deinen Entdeckungsverlauf.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section split-section">
+      <div class="split-content">
+        <span class="eyebrow" id="eyebrow-works">So funktioniert's</span>
+        <h2 id="works-title">Entdecken, erkunden, gemeinsam erforschen</h2>
+        <p id="works-desc">
+          HistoricalPlaces führt dich in wenigen Schritten zu den historischen Sehenswürdigkeiten deiner Region.
+          Die App macht es einfach, Geschichte und Kultur kennenzulernen.
+        </p>
+      </div>
+
+      <div class="steps">
+        <article class="step-card">
+          <span class="step-number">01</span>
+          <h3 id="step-1-title">Karte öffnen</h3>
+          <p id="step-1-desc">Sieh sofort historische Orte in deiner Nähe auf der Karte.</p>
+        </article>
+        <article class="step-card">
+          <span class="step-number">02</span>
+          <h3 id="step-2-title">Details entdecken</h3>
+          <p id="step-2-desc">Klick auf einen Ort und erfahre seine faszinierende Geschichte.</p>
+        </article>
+        <article class="step-card">
+          <span class="step-number">03</span>
+          <h3 id="step-3-title">Besuchen & teilen</h3>
+          <p id="step-3-desc">Besuche Orte und speichere deine Erlebnisse im Verlauf.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section privacy-callout" id="privacy">
+      <div>
+        <span class="eyebrow" id="eyebrow-privacy">Datenschutz</span>
+        <h2 id="privacy-title">Deine Daten bleiben geschützt</h2>
+        <p id="privacy-desc">
+          HistoricalPlaces achtet deine Privatsphäre. Standortdaten werden nur lokal verarbeitet,
+          es gibt keine eigenen Tracker und Eingaben bleiben auf deinem Gerät. Falls vorhanden, wird Google
+          nur für den Play Store verwendet.
+        </p>
+      </div>
+
+      <a class="button button-secondary" href="privacy.html" id="btn-privacy-detail">Datenschutz prüfen</a>
+    </section>
+
+    <section class="cta" id="download">
+      <div class="cta-content">
+        <span class="eyebrow" id="eyebrow-cta">Bereit zu erkunden?</span>
+        <h2 id="cta-title">HistoricalPlaces – dein Reiseführer für Geschichte.</h2>
+        <p id="cta-desc">
+          Lade die App herunter und erkunde die faszinierende Geschichte deiner Region.
+          Alles Wichtigste findest du hier – die Features, Screenshots und der Datenschutz.
+        </p>
+      </div>
+
+      <div class="cta-actions">
+        <div class="download-card">
+          <span id="download-available">Verfügbarkeit</span>
+          <strong id="download-soon">Demnächst im Google Play Store</strong>
+          <p id="download-info">Bis dahin findest du hier alle Informationen zur App und den vollständigen Datenschutz.</p>
+        </div>
+        <a class="button button-primary" href="privacy.html" id="btn-download">Datenschutz prüfen</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 HistoricalPlaces</p>
+    <a href="privacy.html" id="footer-privacy">Datenschutz</a>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
